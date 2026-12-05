@@ -1,3 +1,9 @@
+## [6.0.15](https://github.com/oclif/plugin-command-snapshot/compare/6.0.14...6.0.15) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 6.0.6 to 6.0.10 ([#1082](https://github.com/oclif/plugin-command-snapshot/issues/1082)) ([bc4d566](https://github.com/oclif/plugin-command-snapshot/commit/bc4d566253dc575cce9b40239220b3d35148b53e))
+
 ## [6.0.14](https://github.com/oclif/plugin-command-snapshot/compare/6.0.13...6.0.14) (2026-12-05)
 
 ### Bug Fixes
