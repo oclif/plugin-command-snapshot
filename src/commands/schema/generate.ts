@@ -27,12 +27,15 @@ export class SchemaGenerator {
   private readonly commandGlobs: string[]
   private readonly commandsDir: string | undefined
   private readonly ignoreVoid: boolean
+  private readonly tsconfig: string | undefined
 
   constructor(options: SchemaGenerateOptions) {
     this.base = options.base
     this.ignoreVoid = options.ignoreVoid ?? true
     this.commandsDir = options.commandsDir
     this.commandGlobs = options.commandGlobs ?? GLOB_PATTERNS
+    const tsconfig = path.resolve(this.base.config.root, 'tsconfig.json')
+    this.tsconfig = fs.existsSync(tsconfig) ? tsconfig : undefined
   }
 
   public async generate(): Promise<Schemas> {
@@ -75,6 +78,7 @@ export class SchemaGenerator {
       const config = {
         path: file,
         skipTypeCheck: true,
+        tsconfig: this.tsconfig,
         type: returnType,
       }
       return createGenerator(config).createSchema(config.type)
@@ -134,7 +138,8 @@ export class SchemaGenerator {
       rootDir: path.join(this.base.config.root, 'src'),
     }
     try {
-      const tsConfig = JSON.parse(fs.readFileSync(path.join(this.base.config.root, 'tsconfig.json'), 'utf8'))
+      if (!this.tsconfig) return dirs
+      const tsConfig = JSON.parse(fs.readFileSync(this.tsconfig, 'utf8'))
       if (tsConfig.compilerOptions.rootDir) {
         dirs.rootDir = path.join(this.base.config.root, tsConfig.compilerOptions.rootDir)
       }
