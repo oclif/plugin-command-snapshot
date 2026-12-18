@@ -1,3 +1,9 @@
+## [6.0.17](https://github.com/oclif/plugin-command-snapshot/compare/6.0.16...6.0.17) (2026-12-18)
+
+### Bug Fixes
+
+- use project tsconfig for command schemas ([506b23d](https://github.com/oclif/plugin-command-snapshot/commit/506b23dbc2b7a063121984d8f3e95695c8ac8720))
+
 ## [6.0.16](https://github.com/oclif/plugin-command-snapshot/compare/6.0.15...6.0.16) (2026-12-13)
 
 ### Bug Fixes
