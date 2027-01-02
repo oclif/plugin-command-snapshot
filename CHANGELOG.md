@@ -1,3 +1,9 @@
+## [6.0.22](https://github.com/oclif/plugin-command-snapshot/compare/6.0.21...6.0.22) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.18 to 5.1.20 ([#1094](https://github.com/oclif/plugin-command-snapshot/issues/1094)) ([4e1509c](https://github.com/oclif/plugin-command-snapshot/commit/4e1509cab3d85cf6d30abd70da92307d838f31fb))
+
 ## [6.0.21](https://github.com/oclif/plugin-command-snapshot/compare/6.0.20...6.0.21) (2027-01-01)
 
 ### Bug Fixes
